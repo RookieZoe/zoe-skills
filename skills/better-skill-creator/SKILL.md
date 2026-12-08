@@ -1,9 +1,10 @@
 ---
 name: better-skill-creator
+disable-model-invocation: true
 description: "新建、重构或评审 Agent Skill（SKILL.md 及其 references、assets、scripts）。用户说「做个 skill」「把这段 prompt、这套流程沉淀成 skill」「帮我看看、改改这个 skill」「这个 skill 该触发时不触发、不该触发时乱触发」时使用。"
 metadata:
   author: "RookieZoe<i@rookiezoe.com>"
-  version: "1.3.0"
+  version: "1.3.1"
   tags: "skills, skill-design"
   support: "https://github.com/RookieZoe/zoe-skills"
 ---
