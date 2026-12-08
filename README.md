@@ -69,3 +69,7 @@ skills/
 ## 反馈
 
 问题和建议提到 [Issues](https://github.com/RookieZoe/zoe-skills/issues)。
+
+## 许可
+
+[MIT](./LICENSE)
