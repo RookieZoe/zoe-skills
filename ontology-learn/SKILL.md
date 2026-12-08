@@ -3,7 +3,7 @@ name: ontology-learn
 description: "拆解一个陌生领域或一个不熟的概念（方法论、框架、协议、术语都算）：给领域搭出对象、关系和状态机的骨架，给概念判断它新在哪、和相近概念差在哪、值不值得学。用户说「快速了解、入门 XX 领域」「XX 是什么、新在哪、和 YY 有什么区别、要不要学」，或带着新材料、内行的说法来补充和更正已有的拆解笔记时使用；只要一句话解释的直接回答，要产出 Agent 规格书的交给 vertical-agent-spec。"
 metadata:
   author: "RookieZoe<i@rookiezoe.com>"
-  version: "1.2.0"
+  version: "1.2.1"
   tags: "ontology, learning, domain-modeling, concept-analysis"
   support: "https://github.com/RookieZoe/zoe-skills"
 ---
