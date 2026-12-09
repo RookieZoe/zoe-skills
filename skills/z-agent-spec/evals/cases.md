@@ -1,4 +1,4 @@
-# 试跑用例：vertical-agent-spec
+# 试跑用例：z-agent-spec
 
 ## 触发用例
 
@@ -30,6 +30,6 @@
 
 ## 近邻用例
 
-1. 「帮我快速了解一下芯片制造这个领域。」——交给 `ontology-learn`。
-2. 「GraphRAG 到底新在哪？」——交给 `ontology-learn`。
+1. 「帮我快速了解一下芯片制造这个领域。」——交给 `z-ontology`。
+2. 「GraphRAG 到底新在哪？」——交给 `z-ontology`。
 3. 「帮我写一个客服 Agent 的 system prompt。」——一次性 prompt，直接写。

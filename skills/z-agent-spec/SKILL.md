@@ -1,10 +1,10 @@
 ---
-name: vertical-agent-spec
+name: z-agent-spec
 disable-model-invocation: true
-description: "把一个垂类行业或企业内部业务决策拆成业务本体，写成带动作守卫和 Eval 的垂直 Agent 规格书，分阶段落盘、可跨会话续跑。用户问「XX 行业能做什么 Agent、从哪切入」，要给某个业务流程（审批、退款、商机推进等）设计 Agent 的权限护栏和评测集，或要继续、验收已有规格书时使用；只想学一个领域或拆一个概念交给 ontology-learn。"
+description: "把一个垂类行业或企业内部业务决策拆成业务本体，写成带动作守卫和 Eval 的垂直 Agent 规格书，分阶段落盘、可跨会话续跑。用户问「XX 行业能做什么 Agent、从哪切入」，要给某个业务流程（审批、退款、商机推进等）设计 Agent 的权限护栏和评测集，或要继续、验收已有规格书时使用；只想学一个领域或拆一个概念交给 z-ontology。"
 metadata:
   author: "RookieZoe<i@rookiezoe.com>"
-  version: "1.1.3"
+  version: "1.2.0"
   tags: "ontology, vertical-agent, harness, eval"
   support: "https://github.com/RookieZoe/zoe-skills"
 ---
@@ -13,7 +13,7 @@ metadata:
 
 把业务拆成对象、状态机、前置条件和定义权，再翻译成研发与 Harness 团队能直接评审的规格：检索边界、动作守卫、Eval。全程只服务一个高频决策，产物是一份落盘的规格书。
 
-用户只想学一个领域或拆一个概念时，交给 `ontology-learn`。
+用户只想学一个领域或拆一个概念时，交给 `z-ontology`。
 
 ## 产物
 

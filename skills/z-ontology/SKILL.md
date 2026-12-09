@@ -1,9 +1,9 @@
 ---
-name: ontology-learn
-description: "拆解一个陌生领域或一个不熟的概念（方法论、框架、协议、术语都算）：给领域搭出对象、关系和状态机的骨架，给概念判断它新在哪、和相近概念差在哪、值不值得学。用户说「快速了解、入门 XX 领域」「XX 是什么、新在哪、和 YY 有什么区别、要不要学」，或带着新材料、内行的说法来补充和更正已有的拆解笔记时使用；只要一句话解释的直接回答，要产出 Agent 规格书的交给 vertical-agent-spec。"
+name: z-ontology
+description: "拆解一个陌生领域或一个不熟的概念（方法论、框架、协议、术语都算）：给领域搭出对象、关系和状态机的骨架，给概念判断它新在哪、和相近概念差在哪、值不值得学。用户说「快速了解、入门 XX 领域」「XX 是什么、新在哪、和 YY 有什么区别、要不要学」，或带着新材料、内行的说法来补充和更正已有的拆解笔记时使用；只要一句话解释的直接回答，要产出 Agent 规格书的交给 z-agent-spec。"
 metadata:
   author: "RookieZoe<i@rookiezoe.com>"
-  version: "1.2.3"
+  version: "1.3.0"
   tags: "ontology, learning, domain-modeling, concept-analysis"
   support: "https://github.com/RookieZoe/zoe-skills"
 ---
@@ -12,7 +12,7 @@ metadata:
 
 学一个领域是拿到它的词表和骨架：有哪些对象、对象之间什么关系、能对它们做什么、什么条件下能做。骨架搭好，新概念来了只需要看它挂在哪。产物要能直接拿去问内行、定位盲区、决定先学什么。
 
-用户要的是能进研发评审的 Agent 规格书时，交给 `vertical-agent-spec`；它在有的宿主里只能由用户点名启动，你调用不了时，告诉用户输入它的名字。
+用户要的是能进研发评审的 Agent 规格书时，交给 `z-agent-spec`；它在有的宿主里只能由用户点名启动，你调用不了时，告诉用户输入它的名字。
 
 ## 架子
 

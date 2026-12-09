@@ -1,4 +1,4 @@
-# 试跑用例：better-skill-creator
+# 试跑用例：z-skill-creator
 
 ## 触发用例
 
