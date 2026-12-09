@@ -1,0 +1,31 @@
+{
+  "name": "zoe-skills",
+  "owner": {
+    "name": "RookieZoe"
+  },
+  "metadata": {
+    "description": "RookieZoe 写的 Agent Skill：本体论方法三件套和技能工程。"
+  },
+  "plugins": [
+    {
+      "name": "ontology",
+      "description": "本体论方法：学懂一个领域（z-onto-learn），拆解一块业务（z-onto-biz），把一个决策写成 Agent 规格书（z-onto-agent）。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ontology/z-onto-learn",
+        "./skills/ontology/z-onto-biz",
+        "./skills/ontology/z-onto-agent"
+      ]
+    },
+    {
+      "name": "skill-dev",
+      "description": "技能工程：新建、重构或评审一个 skill（z-skill-creator）。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/skill-dev/z-skill-creator"
+      ]
+    }
+  ]
+}
