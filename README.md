@@ -73,12 +73,14 @@ cp -r zoe-skills/skills/ontology/z-onto-* ~/.claude/skills/
 
 | skill | 默认位置 |
 | --- | --- |
-| `z-onto-learn` | `<工作区根>/ontology-notes/`，每个领域一份 `<领域名>.md`，还没有归属的概念记在 `待归位.md` |
-| `z-onto-biz` | `<工作区根>/biz-maps/`，每个行业或业务一份 `<主题名>_业务拆解书.md`，取证时下载的原件放在同目录的 `_sources/` |
-| `z-onto-agent` | `<工作区根>/agent-specs/`，每个决策一份 `<主题名>_Agent规格书.md` |
+| `z-onto-learn` | `<工作区根>/ontology/notes/`，每个领域一份 `<领域名>.md`，还没有归属的概念记在 `待归位.md` |
+| `z-onto-biz` | `<工作区根>/ontology/biz-maps/`，每个行业或业务一份 `<主题名>_业务拆解书.md`，取证时下载的原件放在同目录的 `_sources/` |
+| `z-onto-agent` | `<工作区根>/ontology/agent-specs/`，每个决策一份 `<主题名>_Agent规格书.md` |
 | `z-skill-creator` | 你指定的 skill 目录 |
 
-没有工作区时，前三个分别用 `~/ontology-notes/`、`~/biz-maps/` 和 `~/vertical-agent-specs/`。都可以在对话里指定别的路径。
+没有工作区时，前三个分别用 `~/ontology/notes/`、`~/ontology/biz-maps/` 和 `~/ontology/agent-specs/`。都可以在对话里指定别的路径。
+
+三个本体论 skill 的产物集中在 `ontology/` 一个目录下。早先版本用的是 `ontology-notes/`、`biz-maps/`、`agent-specs/`（没有工作区时是 `~/ontology-notes/`、`~/biz-maps/`、`~/vertical-agent-specs/`）：新位置里找不到时，skill 会去旧位置找，找到就在原地接着用，不会搬文件。想统一的话自己把旧目录挪进 `ontology/` 即可。
 
 2.0 之前的 `z-onto-agent`（当时叫 `z-agent-spec`、`vertical-agent-spec`）把业务本体和规格写在同一份 `_业务本体与Agent规格书.md` 里。这样的旧文档可以照常续跑和验收，不用迁移。
 
