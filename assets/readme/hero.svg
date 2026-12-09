@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="400" viewBox="0 0 1200 400"
+     role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">zoe-skills — 从本体拆解到 Agent 落地的中文 Agent Skills 技能集</title>
+  <desc id="hero-desc">左侧展示 zoe-skills 名称与核心价值：先找对象、关系、状态机和前置条件，再落成带守卫的 Agent 规格；右侧展示 z-onto-learn、z-onto-biz、z-onto-agent 三环衔接与回写闭环。</desc>
+
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E40AF"/>
+    </marker>
+    <marker id="arrow-guard" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B4533C"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas background (self-contained for GitHub light & dark mode) -->
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="20" fill="#FAF9F6" stroke="#E2DFD7" stroke-width="1.5"/>
+
+  <!-- Subtle architectural vertical divider -->
+  <line x1="612" y1="42" x2="612" y2="358" stroke="#E6E3DB" stroke-width="1.2"/>
+
+  <!-- Left column: identity & plain-language value -->
+  <g id="hero-copy" transform="translate(56 54)">
+    <!-- Eyebrow with ontology node motif -->
+    <circle cx="6" cy="10" r="4.5" fill="#1E40AF"/>
+    <line x1="14" y1="10" x2="32" y2="10" stroke="#1E40AF" stroke-width="1.5"/>
+    <text x="42" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1.2" fill="#1E40AF">AGENT SKILLS · PURE MARKDOWN</text>
+
+    <!-- Repository name -->
+    <text x="0" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#14171A">zoe-skills</text>
+
+    <!-- Plain-language concrete value -->
+    <text x="0" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="500" fill="#2C323B">先找对象、关系、状态机和前置条件，</text>
+    <text x="0" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="500" fill="#2C323B">再把业务落成带守卫的 Agent 规格。</text>
+
+    <!-- Install / entry cue -->
+    <g transform="translate(0 218)">
+      <rect x="0" y="0" width="470" height="44" rx="10" fill="#F2F0EA" stroke="#DFDCD3" stroke-width="1.2"/>
+      <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="600" fill="#1E40AF">$</text>
+      <text x="38" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="500" fill="#14171A">npx skills add RookieZoe/zoe-skills</text>
+    </g>
+
+    <!-- Compact factual metadata -->
+    <g transform="translate(0 296)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#5C636E">
+      <text x="0" y="0">4 skills · 中文 · Haiku 基线 · 零脚本依赖 · MIT</text>
+    </g>
+  </g>
+
+  <!-- Right column: native ontology-to-agent state chain proof -->
+  <g id="hero-proof" transform="translate(652 44)">
+    <text x="0" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="0.8" fill="#5C636E">ONTOLOGY CHAIN · 产物衔接与回写</text>
+
+    <!-- Node 01: z-onto-learn -->
+    <g transform="translate(0 36)">
+      <rect x="0" y="0" width="424" height="72" rx="12" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+      <rect x="14" y="18" width="36" height="36" rx="8" fill="#EEF2FF"/>
+      <text x="32" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">01</text>
+      <text x="64" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#14171A">z-onto-learn</text>
+      <text x="236" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#1E40AF">学懂 · 自动</text>
+      <text x="64" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#5C636E">领域骨架与校准包 → ontology-notes/</text>
+    </g>
+
+    <!-- Connector 01 -> 02 -->
+    <line x1="212" y1="108" x2="212" y2="132" stroke="#1E40AF" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+
+    <!-- Node 02: z-onto-biz -->
+    <g transform="translate(0 136)">
+      <rect x="0" y="0" width="424" height="72" rx="12" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+      <rect x="14" y="18" width="36" height="36" rx="8" fill="#EEF2FF"/>
+      <text x="32" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">02</text>
+      <text x="64" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#14171A">z-onto-biz</text>
+      <text x="236" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#1E40AF">干活 · 手动</text>
+      <text x="64" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#5C636E">状态机与法规红线 → biz-maps/</text>
+    </g>
+
+    <!-- Connector 02 -> 03 -->
+    <line x1="212" y1="208" x2="212" y2="232" stroke="#1E40AF" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+
+    <!-- Node 03: z-onto-agent -->
+    <g transform="translate(0 236)">
+      <rect x="0" y="0" width="424" height="72" rx="12" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.8"/>
+      <rect x="14" y="18" width="36" height="36" rx="8" fill="#1E40AF"/>
+      <text x="32" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#FFFFFF">03</text>
+      <text x="64" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#14171A">z-onto-agent</text>
+      <text x="236" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#1E40AF">落地 · 手动</text>
+      <text x="64" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#5C636E">动作守卫与 Eval → agent-specs/</text>
+    </g>
+
+    <!-- Write-back feedback loop: 03 -> 02 -->
+    <path d="M 424 272 L 464 272 Q 478 272 478 258 L 478 186 Q 478 172 464 172 L 430 172"
+          fill="none" stroke="#B4533C" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow-guard)"/>
+    <text x="488" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#B4533C">验收</text>
+    <text x="488" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#B4533C">回写</text>
+  </g>
+</svg>

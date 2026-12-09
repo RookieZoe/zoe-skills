@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="390" viewBox="0 0 1200 390"
+     role="img" aria-labelledby="anat-title anat-desc">
+  <title id="anat-title">纯 Markdown 技能包结构与 Haiku 试跑闭环</title>
+  <desc id="anat-desc">左侧展示单个 skill 目录结构（SKILL.md、references、assets、evals/cases.md），右侧展示 z-skill-creator 的四步工程流程与面向 Haiku 基线的三条写作规则。</desc>
+
+  <defs>
+    <marker id="a-arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E40AF"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="20" fill="#FAF9F6" stroke="#E2DFD7" stroke-width="1.5"/>
+
+  <!-- Left panel: Skill package anatomy -->
+  <g transform="translate(52 44)">
+    <text x="0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1" fill="#1E40AF">PACKAGE ANATOMY · 零脚本依赖</text>
+    <text x="0" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="30" font-weight="700" fill="#14171A">每个 skill 一个独立目录</text>
+
+    <!-- Directory card -->
+    <g transform="translate(0 78)">
+      <rect x="0" y="0" width="520" height="224" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+
+      <!-- Row 1: SKILL.md -->
+      <rect x="20" y="18" width="184" height="38" rx="8" fill="#1E40AF"/>
+      <text x="36" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#FFFFFF">SKILL.md</text>
+      <text x="220" y="43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#14171A">入口：触发、流程、完成判据</text>
+
+      <!-- Row 2: references/ -->
+      <rect x="20" y="68" width="184" height="38" rx="8" fill="#F2F0EA"/>
+      <text x="36" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="600" fill="#14171A">references/</text>
+      <text x="220" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">按分支或阶段才读的细则</text>
+
+      <!-- Row 3: assets/ -->
+      <rect x="20" y="118" width="184" height="38" rx="8" fill="#F2F0EA"/>
+      <text x="36" y="143" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="600" fill="#14171A">assets/</text>
+      <text x="220" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">落盘笔记与规格书模板</text>
+
+      <!-- Row 4: evals/cases.md -->
+      <rect x="20" y="168" width="184" height="38" rx="8" fill="#FDF2EF" stroke="#EBC5BC" stroke-width="1"/>
+      <text x="36" y="193" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="600" fill="#B4533C">evals/cases.md</text>
+      <text x="220" y="193" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">触发、近邻用例与检查点</text>
+    </g>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="604" y1="44" x2="604" y2="346" stroke="#E6E3DB" stroke-width="1.2"/>
+
+  <!-- Right panel: z-skill-creator & Haiku baseline -->
+  <g transform="translate(636 44)">
+    <text x="0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1" fill="#1E40AF">Z-SKILL-CREATOR · HAIKU BASELINE</text>
+    <text x="0" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="30" font-weight="700" fill="#14171A">先写用例，再写正文，新会话试跑</text>
+
+    <!-- 4-step compact strip -->
+    <g transform="translate(0 78)">
+      <rect x="0" y="0" width="108" height="48" rx="10" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+      <text x="54" y="31" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" font-weight="600" fill="#14171A">01 立项</text>
+      <line x1="108" y1="24" x2="128" y2="24" stroke="#1E40AF" stroke-width="1.8" marker-end="url(#a-arrow-blue)"/>
+
+      <rect x="132" y="0" width="120" height="48" rx="10" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+      <text x="192" y="31" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" font-weight="600" fill="#14171A">02 写用例</text>
+      <line x1="252" y1="24" x2="272" y2="24" stroke="#1E40AF" stroke-width="1.8" marker-end="url(#a-arrow-blue)"/>
+
+      <rect x="276" y="0" width="112" height="48" rx="10" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+      <text x="332" y="31" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" font-weight="600" fill="#14171A">03 正文</text>
+      <line x1="388" y1="24" x2="408" y2="24" stroke="#1E40AF" stroke-width="1.8" marker-end="url(#a-arrow-blue)"/>
+
+      <rect x="412" y="0" width="100" height="48" rx="10" fill="#1E40AF"/>
+      <text x="462" y="31" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" font-weight="600" fill="#FFFFFF">04 试跑</text>
+    </g>
+
+    <!-- 3 Haiku baseline rules -->
+    <g transform="translate(0 148)">
+      <rect x="0" y="0" width="512" height="154" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+      <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#5C636E">面向弱模型（Claude Haiku）的三条硬规则</text>
+      <line x1="24" y1="48" x2="488" y2="48" stroke="#ECEAE3" stroke-width="1.2"/>
+
+      <circle cx="30" cy="76" r="4" fill="#1E40AF"/>
+      <text x="46" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#14171A">规则写在用到它的那一步</text>
+
+      <circle cx="30" cy="108" r="4" fill="#1E40AF"/>
+      <text x="46" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#14171A">容易跳过的动作必须留下痕迹</text>
+
+      <circle cx="30" cy="140" r="4" fill="#B4533C"/>
+      <text x="46" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#14171A">完成判据要能数（并在 Sonnet / Opus 上抽测）</text>
+    </g>
+  </g>
+</svg>
