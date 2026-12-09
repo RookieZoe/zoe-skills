@@ -4,15 +4,15 @@ RookieZoe 写的 Agent Skill，中文，遵循 [Agent Skills](https://agentskill
 
 ## 有哪些 skill
 
-### 本体论方法
+### 本体论方法（`skills/ontology/`）
 
 三个 skill 用同一套办法看一块业务：先找对象、关系、状态机和前置条件，再往上搭东西。按深度排成一条链，每一环都可以单独用。
 
 | skill | 用来做什么 | 产物 | 怎么启动 |
 | --- | --- | --- | --- |
-| [z-onto-learn](./skills/z-onto-learn) | 学懂。拆解一个陌生领域或一个不熟的概念：领域给出对象、关系、状态机的骨架和拿去问内行的校准包；概念判断它新在哪、和旧概念差在哪、值不值得学 | 领域笔记，新概念会挂到已有的笔记上 | 自动。说「快速入门 XX 领域」「XX 是什么、新在哪、要不要学」，或带着内行的说法来更新已有笔记 |
-| [z-onto-biz](./skills/z-onto-biz) | 干活。把一个垂类行业或一块内部业务拆开：产业链和钱、货、用户怎么流，一条流程的对象、状态机、每个动作的前置条件、口径谁拍板、法规红线 | 业务拆解书，分步落盘，可以跨会话续跑，可以带着内行的反馈回来更新 | 手动。输入 `/z-onto-biz` |
-| [z-onto-agent](./skills/z-onto-agent) | 落地。把拆解书里的一个决策写成 Agent 规格书：检索选型、动作守卫、Eval、故障分级、上线度量，最后做一轮验收并回写 | Agent 规格书，按编号引用拆解书里的规则 | 手动。输入 `/z-onto-agent` |
+| [z-onto-learn](./skills/ontology/z-onto-learn) | 学懂。拆解一个陌生领域或一个不熟的概念：领域给出对象、关系、状态机的骨架和拿去问内行的校准包；概念判断它新在哪、和旧概念差在哪、值不值得学 | 领域笔记，新概念会挂到已有的笔记上 | 自动。说「快速入门 XX 领域」「XX 是什么、新在哪、要不要学」，或带着内行的说法来更新已有笔记 |
+| [z-onto-biz](./skills/ontology/z-onto-biz) | 干活。把一个垂类行业或一块内部业务拆开：产业链和钱、货、用户怎么流，一条流程的对象、状态机、每个动作的前置条件、口径谁拍板、法规红线 | 业务拆解书，分步落盘，可以跨会话续跑，可以带着内行的反馈回来更新 | 手动。输入 `/z-onto-biz` |
+| [z-onto-agent](./skills/ontology/z-onto-agent) | 落地。把拆解书里的一个决策写成 Agent 规格书：检索选型、动作守卫、Eval、故障分级、上线度量，最后做一轮验收并回写 | Agent 规格书，按编号引用拆解书里的规则 | 手动。输入 `/z-onto-agent` |
 
 它们怎么接在一起：
 
@@ -23,11 +23,11 @@ RookieZoe 写的 Agent Skill，中文，遵循 [Agent Skills](https://agentskill
 
 `z-onto-agent` 靠读 `z-onto-biz` 目录里的文件来拆流程，所以这两个要装在同一个目录下。
 
-### 技能工程
+### 技能工程（`skills/skill-dev/`）
 
 | skill | 用来做什么 | 怎么启动 |
 | --- | --- | --- |
-| [z-skill-creator](./skills/z-skill-creator) | 新建、重构或评审一个 skill：先立项，先写试跑用例，再写 description 和正文，最后试跑修订 | 手动。输入 `/z-skill-creator` |
+| [z-skill-creator](./skills/skill-dev/z-skill-creator) | 新建、重构或评审一个 skill：先立项，先写试跑用例，再写 description 和正文，最后试跑修订 | 手动。输入 `/z-skill-creator` |
 
 ### 自动和手动
 
@@ -47,10 +47,10 @@ npx skills add RookieZoe/zoe-skills
 
 ```bash
 git clone https://github.com/RookieZoe/zoe-skills.git
-cp -r zoe-skills/skills/z-onto-* ~/.claude/skills/
+cp -r zoe-skills/skills/ontology/z-onto-* ~/.claude/skills/
 ```
 
-四个 skill 都只有 Markdown，没有脚本和依赖。
+仓库里按分类分了目录，装的时候不带分类这一层：每个 skill 的目录直接放进 agent 的 skill 目录。四个 skill 都只有 Markdown，没有脚本和依赖。
 
 ## 产物放在哪
 
@@ -75,11 +75,12 @@ cp -r zoe-skills/skills/z-onto-* ~/.claude/skills/
 
 ```
 skills/
-  <skill 名>/
-    SKILL.md        入口：什么时候用、流程、完成判据
-    references/     某个分支或阶段才读的细则
-    assets/         模板
-    evals/cases.md  试跑用例和检查点
+  <分类>/             ontology（本体论方法）、skill-dev（技能工程）
+    <skill 名>/
+      SKILL.md        入口：什么时候用、流程、完成判据
+      references/     某个分支或阶段才读的细则
+      assets/         模板
+      evals/cases.md  试跑用例和检查点
 ```
 
 ## 试跑
