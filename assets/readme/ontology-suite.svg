@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="540" viewBox="0 0 1200 540"
+     role="img" aria-labelledby="onto-title onto-desc">
+  <title id="onto-title">本体论方法套件（skills/ontology）完整工作流与证据规则</title>
+  <desc id="onto-desc">详细展示 z-onto-learn、z-onto-biz、z-onto-agent 三个 skill 的分支入口、证据分级、共用落盘目录 ontology/、跨级独立开工机制以及验收回写闭环。</desc>
+
+  <defs>
+    <marker id="o-arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E40AF"/>
+    </marker>
+    <marker id="o-arrow-guard" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B4533C"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0.75" y="0.75" width="1198.5" height="538.5" rx="20" fill="#FAF9F6" stroke="#E2DFD7" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <g transform="translate(52 44)">
+    <text x="0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1" fill="#1E40AF">SKILLS / ONTOLOGY /</text>
+    <text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="32" font-weight="700" fill="#14171A">从学懂领域、拆解业务，到写出 Agent 规格</text>
+  </g>
+
+  <!-- Stage 01: z-onto-learn -->
+  <g transform="translate(52 124)">
+    <rect x="0" y="0" width="332" height="292" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">01 · 学懂</text>
+    <rect x="228" y="18" width="80" height="28" rx="6" fill="#EEF2FF"/>
+    <text x="268" y="38" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="16" font-weight="600" fill="#1E40AF">自动触发</text>
+
+    <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#14171A">z-onto-learn</text>
+    <line x1="24" y1="90" x2="308" y2="90" stroke="#ECEAE3" stroke-width="1.2"/>
+
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 三分支：领域 / 概念 / 更新</text>
+    <text x="24" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 产出对象骨架与内行校准包</text>
+    <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 4 档证据：实证 / 口述 / 推断</text>
+
+    <rect x="24" y="206" width="284" height="64" rx="10" fill="#F4F2EC"/>
+    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">OUTPUT</text>
+    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#14171A">ontology/notes/&lt;领域&gt;.md</text>
+  </g>
+
+  <!-- Arrow 01 -> 02 -->
+  <line x1="384" y1="270" x2="430" y2="270" stroke="#1E40AF" stroke-width="2" marker-end="url(#o-arrow-blue)"/>
+
+  <!-- Stage 02: z-onto-biz -->
+  <g transform="translate(434 124)">
+    <rect x="0" y="0" width="332" height="292" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">02 · 干活</text>
+    <rect x="184" y="18" width="124" height="28" rx="6" fill="#F2F0EA"/>
+    <text x="246" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#464D57">/z-onto-biz</text>
+
+    <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#14171A">z-onto-biz</text>
+    <line x1="24" y1="90" x2="308" y2="90" stroke="#ECEAE3" stroke-width="1.2"/>
+
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 行业定盘 + 单流程业务本体</text>
+    <text x="24" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 前置条件 P#、拍板人、红线</text>
+    <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 9 档证据 + 搜开摘原件取证</text>
+
+    <rect x="24" y="206" width="284" height="64" rx="10" fill="#F4F2EC"/>
+    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">OUTPUT (+ _sources/)</text>
+    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#14171A">ontology/biz-maps/*.md</text>
+  </g>
+
+  <!-- Arrow 02 -> 03 -->
+  <line x1="766" y1="270" x2="812" y2="270" stroke="#1E40AF" stroke-width="2" marker-end="url(#o-arrow-blue)"/>
+
+  <!-- Stage 03: z-onto-agent -->
+  <g transform="translate(816 124)">
+    <rect x="0" y="0" width="332" height="292" rx="14" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.8"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">03 · 落地</text>
+    <rect x="166" y="18" width="142" height="28" rx="6" fill="#EEF2FF"/>
+    <text x="237" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#1E40AF">/z-onto-agent</text>
+
+    <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#14171A">z-onto-agent</text>
+    <line x1="24" y1="90" x2="308" y2="90" stroke="#ECEAE3" stroke-width="1.2"/>
+
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 按 P# 继承规则，只做单决策</text>
+    <text x="24" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 检索选型、三档动作、Eval</text>
+    <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#B4533C">• 非 A 档守卫标「不得上线」</text>
+
+    <rect x="24" y="206" width="284" height="64" rx="10" fill="#EEF2FF"/>
+    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#1E40AF">OUTPUT</text>
+    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#1E40AF">ontology/agent-specs/*.md</text>
+  </g>
+
+  <!-- Bottom channels: Write-back loop & Independent start -->
+  <path d="M 982 416 L 982 470 Q 982 484 968 484 L 614 484 Q 600 484 600 470 L 600 424"
+        fill="none" stroke="#B4533C" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#o-arrow-guard)"/>
+  <rect x="640" y="468" width="302" height="32" rx="6" fill="#FAF9F6"/>
+  <text x="791" y="490" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#B4533C">验收问倒的业务规则回写拆解书</text>
+
+  <g transform="translate(52 456)">
+    <rect x="0" y="0" width="510" height="44" rx="10" fill="#F2F0EA" stroke="#DFDCD3" stroke-width="1.2"/>
+    <circle cx="22" cy="22" r="5" fill="#1E40AF"/>
+    <text x="38" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#2C323B">无上游产物也可直接启动下游（会话内现场补拆）</text>
+  </g>
+</svg>

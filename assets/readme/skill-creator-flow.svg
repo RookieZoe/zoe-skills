@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="460" viewBox="0 0 1200 460"
+     role="img" aria-labelledby="sd-title sd-desc">
+  <title id="sd-title">技能工程（skills/skill-dev）测试驱动创建与评审闭环</title>
+  <desc id="sd-desc">展示 z-skill-creator 的六步创建重构流程（立项、补齐信息、先写试跑用例、定结构、写正文、新会话试跑修订）、已有 skill 的评审分支以及面向 Haiku 基线的三条写作规则。</desc>
+
+  <defs>
+    <marker id="sd-arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E40AF"/>
+    </marker>
+    <marker id="sd-arrow-guard" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B4533C"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0.75" y="0.75" width="1198.5" height="458.5" rx="20" fill="#FAF9F6" stroke="#E2DFD7" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <g transform="translate(52 44)">
+    <text x="0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1" fill="#1E40AF">SKILLS / SKILL-DEV / Z-SKILL-CREATOR</text>
+    <text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="32" font-weight="700" fill="#14171A">先写试跑用例，再写正文：该触发时触发，触发后稳定</text>
+  </g>
+
+  <!-- Top row: 6-step pipeline -->
+  <g transform="translate(52 126)">
+    <!-- Step 1 -->
+    <rect x="0" y="0" width="160" height="104" rx="12" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="18" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#1E40AF">01</text>
+    <text x="18" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" font-weight="700" fill="#14171A">立项判断</text>
+    <text x="18" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="17" fill="#5C636E">新建/升级/不做</text>
+    <line x1="160" y1="52" x2="184" y2="52" stroke="#1E40AF" stroke-width="1.8" marker-end="url(#sd-arrow-blue)"/>
+
+    <!-- Step 2 -->
+    <rect x="188" y="0" width="160" height="104" rx="12" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="206" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#1E40AF">02</text>
+    <text x="206" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" font-weight="700" fill="#14171A">补齐边界</text>
+    <text x="206" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="17" fill="#5C636E">主任务与反例</text>
+    <line x1="348" y1="52" x2="372" y2="52" stroke="#1E40AF" stroke-width="1.8" marker-end="url(#sd-arrow-blue)"/>
+
+    <!-- Step 3 (highlighted: evals first!) -->
+    <rect x="376" y="0" width="172" height="104" rx="12" fill="#FDF2EF" stroke="#B4533C" stroke-width="1.8"/>
+    <text x="394" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#B4533C">03 · EVAL FIRST</text>
+    <text x="394" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" font-weight="700" fill="#14171A">先写试跑用例</text>
+    <text x="394" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#B4533C">evals/cases.md</text>
+    <line x1="548" y1="52" x2="572" y2="52" stroke="#1E40AF" stroke-width="1.8" marker-end="url(#sd-arrow-blue)"/>
+
+    <!-- Step 4 -->
+    <rect x="576" y="0" width="156" height="104" rx="12" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="594" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#1E40AF">04</text>
+    <text x="594" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" font-weight="700" fill="#14171A">定主模式</text>
+    <text x="594" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="17" fill="#5C636E">五选一骨架</text>
+    <line x1="732" y1="52" x2="756" y2="52" stroke="#1E40AF" stroke-width="1.8" marker-end="url(#sd-arrow-blue)"/>
+
+    <!-- Step 5 -->
+    <rect x="760" y="0" width="156" height="104" rx="12" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="778" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#1E40AF">05</text>
+    <text x="778" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" font-weight="700" fill="#14171A">写描述正文</text>
+    <text x="778" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#5C636E">SKILL.md</text>
+    <line x1="916" y1="52" x2="940" y2="52" stroke="#1E40AF" stroke-width="1.8" marker-end="url(#sd-arrow-blue)"/>
+
+    <!-- Step 6 -->
+    <rect x="944" y="0" width="152" height="104" rx="12" fill="#1E40AF"/>
+    <text x="962" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#DBEAFE">06</text>
+    <text x="962" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">试跑修订</text>
+    <text x="962" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="17" fill="#DBEAFE">独立新会话</text>
+  </g>
+
+  <!-- Bottom row: 2 detail boxes -->
+  <!-- Left box: Review branch & isolation rule -->
+  <g transform="translate(52 260)">
+    <rect x="0" y="0" width="528" height="156" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#1E40AF">REVIEW &amp; CONTEXT ISOLATION</text>
+    <line x1="24" y1="48" x2="504" y2="48" stroke="#ECEAE3" stroke-width="1.2"/>
+
+    <text x="24" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#14171A">• 评审已有 skill 直接走 references/review.md</text>
+    <text x="24" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#14171A">• evals/cases.md 不被引用，不占运行时上下文</text>
+    <text x="24" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#5C636E">• 触发用例 3+ 条、近邻反例 2+ 条、逐条检查点</text>
+  </g>
+
+  <!-- Right box: 3 weak-model rules -->
+  <g transform="translate(604 260)">
+    <rect x="0" y="0" width="544" height="156" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#B4533C">HAIKU BASELINE · 面向弱模型的三条写法</text>
+    <line x1="24" y1="48" x2="520" y2="48" stroke="#ECEAE3" stroke-width="1.2"/>
+
+    <text x="24" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#14171A">• 规则写在用到它的那一步（不堆在开头总则）</text>
+    <text x="24" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#14171A">• 容易跳过的动作必须留下可见痕迹</text>
+    <text x="24" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#5C636E">• 完成判据要能数，以 Haiku 为基线、Sonnet/Opus 抽测</text>
+  </g>
+</svg>
