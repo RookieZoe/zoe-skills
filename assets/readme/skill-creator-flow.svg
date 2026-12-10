@@ -42,7 +42,7 @@
     <rect x="376" y="0" width="172" height="104" rx="12" fill="#FDF2EF" stroke="#B4533C" stroke-width="1.8"/>
     <text x="394" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#B4533C">03 · EVAL FIRST</text>
     <text x="394" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" font-weight="700" fill="#14171A">先写试跑用例</text>
-    <text x="394" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#B4533C">evals/cases.md</text>
+    <text x="394" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#B4533C">evals/…/cases.md</text>
     <line x1="548" y1="52" x2="572" y2="52" stroke="#1E40AF" stroke-width="1.8" marker-end="url(#sd-arrow-blue)"/>
 
     <!-- Step 4 -->
@@ -74,7 +74,7 @@
     <line x1="24" y1="48" x2="504" y2="48" stroke="#ECEAE3" stroke-width="1.2"/>
 
     <text x="24" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#14171A">• 评审已有 skill 直接走 references/review.md</text>
-    <text x="24" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#14171A">• evals/cases.md 不被引用，不占运行时上下文</text>
+    <text x="24" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#14171A">• 用例放在 skill 目录外，不随 skill 安装</text>
     <text x="24" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#5C636E">• 触发用例 3+ 条、近邻反例 2+ 条、逐条检查点</text>
   </g>
 

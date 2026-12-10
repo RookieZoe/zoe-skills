@@ -44,12 +44,13 @@ skills/
       SKILL.md        入口：什么时候用、流程、完成判据
       references/     某个分支或阶段才读的细则
       assets/         模板
-      evals/cases.md  试跑用例和检查点
+evals/
+  <skill 名>/cases.md  试跑用例和检查点，不随 skill 安装
 ```
 
 ## 试跑
 
-每个 skill 的 `evals/cases.md` 列了触发用例、近邻用例和逐条检查点。改 skill 之后照着跑：每个用例开一个不带上下文的新会话，把产物和过程对着检查点看。
+`evals/<skill 名>/cases.md` 列了每个 skill 的触发用例、近邻用例和逐条检查点。改 skill 之后照着跑：每个用例开一个不带上下文的新会话，把产物和过程对着检查点看。
 
 这些 skill 以 Claude 的 Haiku 为必须通过的基线，并在 Sonnet、Opus 上抽测。
 

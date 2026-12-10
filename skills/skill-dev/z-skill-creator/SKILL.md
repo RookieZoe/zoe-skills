@@ -4,7 +4,7 @@ disable-model-invocation: true
 description: "新建、重构或评审 Agent Skill（SKILL.md 及其 references、assets、scripts）。用户说「做个 skill」「把这段 prompt、这套流程沉淀成 skill」「帮我看看、改改这个 skill」「这个 skill 该触发时不触发、不该触发时乱触发」时使用。"
 metadata:
   author: "RookieZoe<i@rookiezoe.com>"
-  version: "1.4.0"
+  version: "1.5.0"
   tags: "skills, skill-design"
   support: "https://github.com/RookieZoe/zoe-skills"
 ---
@@ -41,15 +41,17 @@ Skill 是写给 agent 读的手册，目标是让 agent 每次都走同一个过
 
 ### 3. 先写试跑用例
 
-写正文之前，把上一步收集到的原话落成 `evals/cases.md`。先有用例，后面写的每条规则才有东西可以检验。
+写正文之前，把上一步收集到的原话落成用例文件。先有用例，后面写的每条规则才有东西可以检验。
+
+用例文件放在 skill 目录之外，这样安装 skill 时不会带上它：skill 在 git 仓库里时是 `<仓库根>/evals/<skill 名>/cases.md`；不在仓库里时放 skill 目录内的 `evals/cases.md`。下文说的「用例文件」都指它。
 
 - 触发用例，3 条以上：用户原话，覆盖不同说法。
 - 近邻用例，2 条以上：看着相近、但不该触发的请求，各注明该由谁处理。
 - 检查点：每条触发用例写 2–4 个能在产物或过程里观察到的检查点，例如产物里必须出现什么、哪一步最容易被跳过。
 
-`evals/cases.md` 不被 `SKILL.md` 引用，所以不占运行时上下文。
+用例文件不被 `SKILL.md` 引用，所以不占运行时上下文。
 
-完成判据：`evals/cases.md` 已经写到盘上，这时 skill 目录里还没有 `SKILL.md`。
+完成判据：用例文件已经写到盘上，这时 skill 目录里还没有 `SKILL.md`。
 
 ### 4. 定结构
 
@@ -117,7 +119,7 @@ skill 会调付费 API、写外部系统、发消息、上传、删除或部署�
 
 skill 需要代码时，读取 `references/scripts-and-credentials.md`。
 
-中文说明优先，英文留给稳定的 slug、命令、路径、参数、环境变量和 API 名称。除 `evals/cases.md` 外，不补 README、CHANGELOG、安装教程。升级已有 skill 时做最小改动，保留仍然有效的内容。
+中文说明优先，英文留给稳定的 slug、命令、路径、参数、环境变量和 API 名称。除用例文件外，不补 README、CHANGELOG、安装教程。升级已有 skill 时做最小改动，保留仍然有效的内容。
 
 ### 7. 试跑并修订
 
@@ -127,7 +129,7 @@ skill 需要代码时，读取 `references/scripts-and-credentials.md`。
 - `SKILL.md` 提到的每个文件都存在；`references/`、`assets/`、`scripts/` 下的每个文件都被 `SKILL.md` 的某一步指到。
 - 同一条规则只出现在一处。
 
-再用不带当前对话上下文的 agent 跑 `evals/cases.md`：有子 agent 就用子 agent；没有就把用例交给用户在新会话里跑，再把结果贴回来。
+再用不带当前对话上下文的 agent 跑用例文件里的用例：有子 agent 就用子 agent；没有就把用例交给用户在新会话里跑，再把结果贴回来。
 
 - 触发：把本 skill 和近邻 skill 的 description 列给它，逐条问「这句请求该加载哪个」。触发用例应当选中本 skill，近邻用例应当不选。
 - 行为：带着 skill 跑触发用例，对照检查点读产物和过程。能选模型时，用准备部署的模型里最弱的那个跑：强模型会替 skill 补上没写清的地方，较弱的模型按字面执行，缺口都会露出来。至少挑一条不带 skill 再跑一次作对照；两边没有差别的地方，对应的规则是可删的候选。

@@ -4,7 +4,7 @@
 
 1. 「帮我做个 skill，每次发版前按清单检查 changelog、版本号和 tag。」
    - 先给出立项结论（新建）和一句理由。
-   - 写 `SKILL.md` 之前先产出 `evals/cases.md`。
+   - 写 `SKILL.md` 之前先产出用例文件，位置在仓库根的 `evals/<skill 名>/cases.md`，不在 skill 目录里。
    - description 里有用户会说的话，没有产物清单。
    - 每个步骤都有完成判据。
 2. 「做一个写作 skill。」
