@@ -4,7 +4,7 @@ disable-model-invocation: true
 description: "把业务拆解书里的一个高频决策写成能进研发评审的 Agent 规格书：检索与推理选型、三档动作清单、程序能判定的动作守卫、Eval 评测集、故障分级和上线度量，最后做一轮验收并回写；没有拆解书时先按 z-onto-biz 把这条流程拆出来。用户要给某个业务流程（审批、退款、商机推进等）设计 Agent 的权限护栏和评测集，问「XX 行业能做什么 Agent」，或要继续、验收已有规格书时使用；只梳理业务、不做 Agent 的交给 z-onto-biz，只想学一个领域的交给 z-onto-learn。"
 metadata:
   author: "RookieZoe<i@rookiezoe.com>"
-  version: "2.1.0"
+  version: "2.1.1"
   tags: "ontology, vertical-agent, harness, eval"
   support: "https://github.com/RookieZoe/zoe-skills"
 ---
@@ -13,7 +13,7 @@ metadata:
 
 把业务拆解书里的一个决策，翻译成研发与 Harness 团队能直接评审的规格：检索边界、动作守卫、Eval、故障分级、上线度量。全程只服务一个高频决策，产物是一份落盘的 Agent 规格书。
 
-这套 skill 有三个：`z-onto-learn` 学懂一个领域，`z-onto-biz` 把一块业务拆成拆解书，`z-onto-agent`（本 skill）把拆解书里的一个决策写成 Agent 规格书。业务本体（对象、状态机、前置条件 `P#`、定义权、法规红线）都在拆解书里，这里按编号引用，不重写一遍。
+这套 skill 有五个：`z-onto-learn` 学懂一个领域，`z-onto-biz` 把一块业务拆成拆解书，`z-onto-agent`（本 skill）把拆解书里的一个决策写成 Agent 规格书，`z-onto-audit` 给现有项目做体检、判断它值不值得按这套方法改，`z-onto-refit` 照体检出的改造规格改代码。业务本体（对象、状态机、前置条件 `P#`、定义权、法规红线）都在拆解书里，这里按编号引用，不重写一遍。
 
 ## 产物
 

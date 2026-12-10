@@ -4,7 +4,7 @@ disable-model-invocation: true
 description: "把一个垂类行业或一块内部业务拆成业务拆解书：产业链和钱、货、用户怎么流，一条流程的核心对象、状态机、每个动作的前置条件、口径谁拍板、法规红线，分步落盘、可跨会话续跑。用户说「帮我梳理、拆解 XX 行业或 XX 业务流程」「XX 行业值得从哪一环切入」，或带着内行的反馈来更新、续做已有的拆解书时使用；只想入门学一个领域或一个概念交给 z-onto-learn，要 Agent 的动作守卫和 Eval 交给 z-onto-agent。"
 metadata:
   author: "RookieZoe<i@rookiezoe.com>"
-  version: "1.1.0"
+  version: "1.1.1"
   tags: "ontology, business-analysis, domain-modeling, vertical"
   support: "https://github.com/RookieZoe/zoe-skills"
 ---
@@ -13,13 +13,15 @@ metadata:
 
 把一个行业或一块内部业务拆成一份落盘的「业务拆解书」。它分两部分：行业定盘（产业链、三条流转链、议价或运转五问、候选流程），和业务本体（一条流程的对象、关系、状态机、前置条件、定义权、法规红线、利益锚点、校准包）。拆解书拿去改流程、做系统设计、带新人都能用，也是 `z-onto-agent` 写 Agent 规格书的输入。
 
-这套 skill 有三个，按深度排：
+这套 skill 有五个，前三个按深度排：
 
 - `z-onto-learn`：为了学懂。一轮出一份领域笔记，或一张概念卡。
 - `z-onto-biz`（本 skill）：为了干活。多轮，取证到规则、阈值和拍板人。
 - `z-onto-agent`：把拆解书里的一个决策写成 Agent 规格书。
+- `z-onto-audit`：给现有项目做体检，判断它值不值得按这套方法改。
+- `z-onto-refit`：照体检出的改造规格改现有项目的代码。
 
-用户只想入门或拆一个概念时交给 `z-onto-learn`。用户要 Agent 的守卫和 Eval 时，告诉他拆解做完后输入 `/z-onto-agent`；这里不写 Agent 的守卫、Eval 和上线度量。
+用户只想入门或拆一个概念时交给 `z-onto-learn`。用户要 Agent 的守卫和 Eval 时，告诉他拆解做完后输入 `/z-onto-agent`；这里不写 Agent 的守卫、Eval 和上线度量。用户要评估一个现有系统或 Agent 该不该改时，告诉他输入 `/z-onto-audit`；已经决定要改时，输入 `/z-onto-refit`。
 
 ## 产物
 

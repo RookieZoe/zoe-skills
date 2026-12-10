@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="540" viewBox="0 0 1200 540"
+     width="1200" height="780" viewBox="0 0 1200 780"
      role="img" aria-labelledby="onto-title onto-desc">
   <title id="onto-title">本体论方法套件（skills/ontology）完整工作流与证据规则</title>
-  <desc id="onto-desc">详细展示 z-onto-learn、z-onto-biz、z-onto-agent 三个 skill 的分支入口、证据分级、共用落盘目录 ontology/、跨级独立开工机制以及验收回写闭环。</desc>
+  <desc id="onto-desc">详细展示 z-onto-learn、z-onto-biz、z-onto-agent 三个 skill 的分支入口、证据分级、共用落盘目录 ontology/、跨级独立开工机制以及验收回写闭环，以及给现有项目做体检的 z-onto-audit、它交给 z-onto-biz 和 z-onto-agent 的两个出口，和照改造规格改代码的 z-onto-refit。</desc>
 
   <defs>
     <marker id="o-arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -14,12 +14,12 @@
   </defs>
 
   <!-- Canvas background -->
-  <rect x="0.75" y="0.75" width="1198.5" height="538.5" rx="20" fill="#FAF9F6" stroke="#E2DFD7" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="778.5" rx="20" fill="#FAF9F6" stroke="#E2DFD7" stroke-width="1.5"/>
 
   <!-- Header -->
   <g transform="translate(52 44)">
     <text x="0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1" fill="#1E40AF">SKILLS / ONTOLOGY /</text>
-    <text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="32" font-weight="700" fill="#14171A">从学懂领域、拆解业务，到写出 Agent 规格</text>
+    <text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="32" font-weight="700" fill="#14171A">从学懂领域、拆解业务、写出 Agent 规格，到体检和改造现有项目</text>
   </g>
 
   <!-- Stage 01: z-onto-learn -->
@@ -92,8 +92,45 @@
   <text x="791" y="490" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#B4533C">验收问倒的业务规则回写拆解书</text>
 
   <g transform="translate(52 456)">
-    <rect x="0" y="0" width="510" height="44" rx="10" fill="#F2F0EA" stroke="#DFDCD3" stroke-width="1.2"/>
+    <rect x="0" y="0" width="456" height="44" rx="10" fill="#F2F0EA" stroke="#DFDCD3" stroke-width="1.2"/>
     <circle cx="22" cy="22" r="5" fill="#1E40AF"/>
     <text x="38" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#2C323B">无上游产物也可直接启动下游（会话内现场补拆）</text>
+  </g>
+  <!-- Stage 04: z-onto-audit (existing projects) -->
+  <line x1="548" y1="548" x2="548" y2="424" stroke="#1E40AF" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#o-arrow-blue)"/>
+  <path d="M 700 548 L 700 532 Q 700 520 712 520 L 1078 520 Q 1090 520 1090 508 L 1090 424"
+        fill="none" stroke="#1E40AF" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#o-arrow-blue)"/>
+  <g transform="translate(52 548)">
+    <rect x="0" y="0" width="714" height="192" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">04 · 体检</text>
+    <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#14171A">z-onto-audit</text>
+    <rect x="24" y="90" width="142" height="28" rx="6" fill="#F2F0EA"/>
+    <text x="95" y="110" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#464D57">/z-onto-audit</text>
+    <line x1="206" y1="20" x2="206" y2="172" stroke="#ECEAE3" stroke-width="1.2"/>
+
+    <text x="226" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 读现有项目的代码、库表、提示词，逐条筛症状</text>
+    <text x="226" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 结论四选一：不适用 / 不用改 / 暂不改 / 值得改</text>
+    <text x="226" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 规则没人说得清交 biz，缺守卫和 Eval 交 agent</text>
+
+    <rect x="226" y="122" width="464" height="48" rx="10" fill="#F4F2EC"/>
+    <text x="240" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">OUTPUT</text>
+    <text x="318" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#14171A">ontology/audits/*.md</text>
+  </g>
+
+  <!-- Arrow 04 -> 05 -->
+  <line x1="766" y1="644" x2="812" y2="644" stroke="#1E40AF" stroke-width="2" marker-end="url(#o-arrow-blue)"/>
+
+  <!-- Stage 05: z-onto-refit -->
+  <g transform="translate(816 548)">
+    <rect x="0" y="0" width="332" height="192" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">05 · 改造</text>
+    <rect x="166" y="18" width="142" height="28" rx="6" fill="#F2F0EA"/>
+    <text x="237" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#464D57">/z-onto-refit</text>
+    <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#14171A">z-onto-refit</text>
+    <line x1="24" y1="90" x2="308" y2="90" stroke="#ECEAE3" stroke-width="1.2"/>
+
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 先写验收用例，再改旧写入点</text>
+    <text x="24" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 一步一提交，记录回写体检书</text>
+    <text x="24" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#B4533C">• 待校准的规则不写进代码</text>
   </g>
 </svg>

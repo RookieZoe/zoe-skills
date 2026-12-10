@@ -3,7 +3,7 @@ name: z-onto-learn
 description: "拆解一个陌生领域或一个不熟的概念（方法论、框架、协议、术语都算）：给领域搭出对象、关系和状态机的骨架，给概念判断它新在哪、和相近概念差在哪、值不值得学。用户说「快速了解、入门 XX 领域」「XX 是什么、新在哪、和 YY 有什么区别、要不要学」，或带着新材料、内行的说法来补充和更正已有的拆解笔记时使用；只要一句话解释的直接回答，要把一块业务拆到流程、规则和拍板人的交给 z-onto-biz，要 Agent 规格书的交给 z-onto-agent。"
 metadata:
   author: "RookieZoe<i@rookiezoe.com>"
-  version: "1.5.0"
+  version: "1.5.1"
   tags: "ontology, learning, domain-modeling, concept-analysis"
   support: "https://github.com/RookieZoe/zoe-skills"
 ---
@@ -12,7 +12,7 @@ metadata:
 
 学一个领域是拿到它的词表和骨架：有哪些对象、对象之间什么关系、能对它们做什么、什么条件下能做。骨架搭好，新概念来了只需要看它挂在哪。产物要能直接拿去问内行、定位盲区、决定先学什么。
 
-这套 skill 有三个，按深度排：`z-onto-learn`（本 skill）为了学懂，一轮出一份笔记；`z-onto-biz` 为了干活，把一块业务拆到流程、规则、阈值和拍板人，多轮落盘；`z-onto-agent` 把拆解出的一个决策写成 Agent 规格书。用户要的是后两样时交给对应的 skill；它们在有的宿主里只能由用户点名启动，你调用不了时，告诉用户输入 `/z-onto-biz` 或 `/z-onto-agent`。
+这套 skill 有五个，前三个按深度排：`z-onto-learn`（本 skill）为了学懂，一轮出一份笔记；`z-onto-biz` 为了干活，把一块业务拆到流程、规则、阈值和拍板人，多轮落盘；`z-onto-agent` 把拆解出的一个决策写成 Agent 规格书。另外两个面向现有项目：`z-onto-audit` 做体检，判断它值不值得按这套方法改；`z-onto-refit` 照体检出的改造规格改代码。用户要的是后四样时交给对应的 skill；它们在有的宿主里只能由用户点名启动，你调用不了时，告诉用户输入 `/z-onto-biz`、`/z-onto-agent`、`/z-onto-audit` 或 `/z-onto-refit`。
 
 ## 架子
 

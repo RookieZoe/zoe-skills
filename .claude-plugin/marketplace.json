@@ -4,18 +4,20 @@
     "name": "RookieZoe"
   },
   "metadata": {
-    "description": "RookieZoe 写的 Agent Skill：本体论方法三件套和技能工程。"
+    "description": "RookieZoe 写的 Agent Skill：本体论方法五件套和技能工程。"
   },
   "plugins": [
     {
       "name": "ontology",
-      "description": "本体论方法：学懂一个领域（z-onto-learn），拆解一块业务（z-onto-biz），把一个决策写成 Agent 规格书（z-onto-agent）。",
+      "description": "本体论方法：学懂一个领域（z-onto-learn），拆解一块业务（z-onto-biz），把一个决策写成 Agent 规格书（z-onto-agent），给现有项目做体检（z-onto-audit），照改造规格改代码（z-onto-refit）。",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/ontology/z-onto-learn",
         "./skills/ontology/z-onto-biz",
-        "./skills/ontology/z-onto-agent"
+        "./skills/ontology/z-onto-agent",
+        "./skills/ontology/z-onto-audit",
+        "./skills/ontology/z-onto-refit"
       ]
     },
     {
