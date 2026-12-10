@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | 本体论方法 | `z-onto-learn`、`z-onto-biz`、`z-onto-agent`、`z-onto-audit`、`z-onto-refit` | 先找对象、关系、状态机和前置条件，再落成领域笔记、业务拆解书或 Agent 规格书；也给现有项目做体检，并照改造规格动手改 | [skills/ontology](./skills/ontology/README.md) |
 | 技能工程 | `z-skill-creator` | 新建、重构或评审一个 skill，先写试跑用例再写正文 | [skills/skill-dev](./skills/skill-dev/README.md) |
-| AI 产品 | `z-ai-eval` | 给一个已有的 AI 功能设计评测，跑完后判读结果，给一句上不上线的结论 | [skills/ai-product](./skills/ai-product/README.md) |
+| 产品经理 | `z-ai-shape`、`z-ai-eval`、`z-ai-cost`、`z-ab-test`、`z-market-size` | 给 AI 功能定形态、设计评测并判读结果、算清成本和毛利；设计并判读两组 A/B 实验；测算一个产品的市场规模 | [skills/pm](./skills/pm/README.md) |
 
 ### 自动和手动
 

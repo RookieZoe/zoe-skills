@@ -1,0 +1,21 @@
+{
+  "name": "搜索框改版",
+  "plan": {"registered": "事前", "ratio": [50, 50], "days": 14, "alpha": 0.05, "power": 0.8},
+  "assignment": {"control": 41200, "treatment": 41050},
+  "run": {"days_run": 14, "stopped_early": false, "peeked": true, "changed_midway": false},
+  "primary": {
+    "name": "搜索后点击率", "type": "比例", "direction": "越高越好", "mde_rel": 0.04,
+    "control": {"n": 41200, "x": 12360},
+    "treatment": {"n": 41050, "x": 12890}
+  },
+  "guardrails": [
+    {"name": "搜索无结果率", "type": "比例", "direction": "越低越好",
+     "control": {"n": 41200, "x": 2060}, "treatment": {"n": 41050, "x": 2090}},
+    {"name": "搜索耗时（毫秒）", "type": "均值", "direction": "越低越好",
+     "control": {"n": 41200, "mean": 312, "sd": 140}, "treatment": {"n": 41050, "mean": 314, "sd": 142}}
+  ],
+  "segments": [
+    {"name": "新用户", "control": {"n": 12300, "x": 3320}, "treatment": {"n": 12250, "x": 3510}},
+    {"name": "老用户", "control": {"n": 28900, "x": 9040}, "treatment": {"n": 28800, "x": 9380}}
+  ]
+}

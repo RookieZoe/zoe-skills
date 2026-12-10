@@ -4,7 +4,7 @@
     "name": "RookieZoe"
   },
   "metadata": {
-    "description": "RookieZoe 写的 Agent Skill：本体论方法五件套、技能工程和 AI 产品。"
+    "description": "RookieZoe 写的 Agent Skill：本体论方法五件套、技能工程和产品经理方法。"
   },
   "plugins": [
     {
@@ -30,12 +30,16 @@
       ]
     },
     {
-      "name": "ai-product",
-      "description": "AI 产品：给一个已有的 AI 功能设计评测并判读结果（z-ai-eval）。",
+      "name": "pm",
+      "description": "产品经理：给 AI 功能定形态（z-ai-shape）、设计评测并判读结果（z-ai-eval）、算成本和毛利（z-ai-cost）；设计并判读 A/B 实验（z-ab-test），测算市场规模（z-market-size）。",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/ai-product/z-ai-eval"
+        "./skills/pm/z-ai-shape",
+        "./skills/pm/z-ai-eval",
+        "./skills/pm/z-ai-cost",
+        "./skills/pm/z-ab-test",
+        "./skills/pm/z-market-size"
       ]
     }
   ]

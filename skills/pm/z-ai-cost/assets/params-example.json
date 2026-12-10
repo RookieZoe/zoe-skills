@@ -1,0 +1,61 @@
+{
+  "currency": "元",
+  "task_name": "合同摘要",
+  "prices": {
+    "model-large": {
+      "input": {"v": 3, "src": "报价"},
+      "output": {"v": 15, "src": "报价"},
+      "cache_read": {"v": 0.3, "src": "报价"},
+      "cache_write": {"v": 3.75, "src": "报价"}
+    },
+    "model-small": {
+      "input": {"v": null, "src": "待给"},
+      "output": {"v": null, "src": "待给"}
+    }
+  },
+  "calls": [
+    {
+      "name": "摘要主调用",
+      "model": "model-large",
+      "system_tokens": {"v": 1800, "src": "代码推算"},
+      "input_tokens": {"v": 6000, "src": "日志"},
+      "output_tokens": {"v": 700, "src": "日志"},
+      "thinking_tokens": {"v": 0, "src": "代码推算"},
+      "turns": {"v": 1, "src": "代码推算"},
+      "history": "none",
+      "cache": false,
+      "per_task": {"v": 1, "src": "代码推算"},
+      "retry_rate": {"v": 0.05, "src": "假设"}
+    },
+    {
+      "name": "追问对话",
+      "model": "model-large",
+      "system_tokens": {"v": 1800, "src": "代码推算"},
+      "input_tokens": {"v": 80, "src": "假设"},
+      "output_tokens": {"v": 300, "src": "假设"},
+      "turns": {"v": 4, "src": "用户口述"},
+      "history": "full",
+      "cache": false,
+      "per_task": {"v": 1, "src": "代码推算"},
+      "retry_rate": {"v": 0, "src": "假设"}
+    }
+  ],
+  "other_costs": [
+    {"name": "条款检索", "per_task": {"v": 0.002, "src": "账单"}}
+  ],
+  "plans": [
+    {
+      "name": "专业版",
+      "price_per_month": {"v": 99, "src": "用户口述"},
+      "payment_fee_rate": {"v": 0.006, "src": "用户口述"},
+      "users": {"v": 400, "src": "用户口述"},
+      "usage": {
+        "P50": {"v": 40, "src": "日志"},
+        "均值": {"v": 75, "src": "日志"},
+        "P90": {"v": 210, "src": "日志"},
+        "P99": {"v": 900, "src": "日志"}
+      }
+    }
+  ],
+  "scenarios": []
+}
