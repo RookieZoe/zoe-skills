@@ -4,7 +4,7 @@
     "name": "RookieZoe"
   },
   "metadata": {
-    "description": "RookieZoe 写的 Agent Skill：本体论方法五件套和技能工程。"
+    "description": "RookieZoe 写的 Agent Skill：本体论方法五件套、技能工程和 AI 产品。"
   },
   "plugins": [
     {
@@ -27,6 +27,15 @@
       "strict": false,
       "skills": [
         "./skills/skill-dev/z-skill-creator"
+      ]
+    },
+    {
+      "name": "ai-product",
+      "description": "AI 产品：给一个已有的 AI 功能设计评测并判读结果（z-ai-eval）。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ai-product/z-ai-eval"
       ]
     }
   ]
