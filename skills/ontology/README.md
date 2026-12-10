@@ -39,17 +39,17 @@
 
 ## 产物放在哪
 
-默认共用 `<工作区根>/ontology/`（没有工作区时用 `~/ontology/`）：
+默认共用 `<工作区根>/.z-skills/ontology/`（没有工作区时用 `~/.z-skills/ontology/`）：
 
 | skill | 默认位置 |
 | --- | --- |
-| `z-onto-learn` | `ontology/notes/`，每个领域一份 `<领域名>.md`，还没归属的概念记在 `待归位.md` |
-| `z-onto-biz` | `ontology/biz-maps/`，每个行业或业务一份 `<主题名>_业务拆解书.md`，取证下载的原件放在同目录的 `_sources/` |
-| `z-onto-agent` | `ontology/agent-specs/`，每个决策一份 `<主题名>_Agent规格书.md` |
-| `z-onto-audit` | `ontology/audits/`，每个项目一份 `<项目名>_本体体检书.md` |
+| `z-onto-learn` | `.z-skills/ontology/notes/`，每个领域一份 `<领域名>.md`，还没归属的概念记在 `待归位.md` |
+| `z-onto-biz` | `.z-skills/ontology/biz-maps/`，每个行业或业务一份 `<主题名>_业务拆解书.md`，取证下载的原件放在同目录的 `_sources/` |
+| `z-onto-agent` | `.z-skills/ontology/agent-specs/`，每个决策一份 `<主题名>_Agent规格书.md` |
+| `z-onto-audit` | `.z-skills/ontology/audits/`，每个项目一份 `<项目名>_本体体检书.md` |
 | `z-onto-refit` | 代码改动在项目的 `refit/m<编号>` 分支上；执行记录写在体检书的「阶段四：改造执行」里 |
 
-都可以在对话里指定别的路径。如果之前用过旧目录（`ontology-notes/`、`biz-maps/`、`agent-specs/`，或 `~/vertical-agent-specs/`），或者 2.0 之前的合写文档 `_业务本体与Agent规格书.md`，skill 会在原位置接着续跑和验收，不用搬文件。
+都可以在对话里指定别的路径。如果之前用过旧目录（`<工作区根>/ontology/` 下的四个目录，更早的 `ontology-notes/`、`biz-maps/`、`agent-specs/`，或 `~/vertical-agent-specs/`），或者 2.0 之前的合写文档 `_业务本体与Agent规格书.md`，skill 会在原位置接着续跑和验收，不用搬文件。
 
 ## 联网和工具
 

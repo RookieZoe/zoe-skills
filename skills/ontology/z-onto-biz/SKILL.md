@@ -4,7 +4,7 @@ disable-model-invocation: true
 description: "把一个垂类行业或一块内部业务拆成业务拆解书：产业链和钱、货、用户怎么流，一条流程的核心对象、状态机、每个动作的前置条件、口径谁拍板、法规红线，分步落盘、可跨会话续跑。用户说「帮我梳理、拆解 XX 行业或 XX 业务流程」「XX 行业值得从哪一环切入」，或带着内行的反馈来更新、续做已有的拆解书时使用；只想入门学一个领域或一个概念交给 z-onto-learn，要 Agent 的动作守卫和 Eval 交给 z-onto-agent。"
 metadata:
   author: "RookieZoe<i@rookiezoe.com>"
-  version: "1.1.1"
+  version: "1.2.0"
   tags: "ontology, business-analysis, domain-modeling, vertical"
   support: "https://github.com/RookieZoe/zoe-skills"
 ---
@@ -26,7 +26,7 @@ metadata:
 ## 产物
 
 - 文件：`<主题名>_业务拆解书.md`，首次落盘时按 `assets/map-template.md` 建档，并用一句话告诉用户存放路径。
-- 位置：用户指定的路径；没指定时用 `<工作区根>/ontology/biz-maps/`；没有工作区时用 `~/ontology/biz-maps/`。这个目录里没有要找的拆解书，而旧位置 `<工作区根>/biz-maps/`（或 `~/biz-maps/`）里有时，在旧位置接着用那一份，不搬文件。
+- 位置：用户指定的路径；没指定时用 `<工作区根>/.z-skills/ontology/biz-maps/`；没有工作区时用 `~/.z-skills/ontology/biz-maps/`。这个目录里没有要找的拆解书，而旧位置 `<工作区根>/ontology/biz-maps/`、`<工作区根>/biz-maps/`（或 `~/ontology/biz-maps/`、`~/biz-maps/`）里有时，在旧位置接着用那一份，不搬文件。
 - 每完成一个 Step 就写入文档，同时更新顶部「进度状态」和底部「待验证清单」。跨会话续跑只靠这份文档，所以写完一个 Step 再开始下一个。
 - 新证据推翻旧假设时，直接覆盖原字段、升级证据标注，并在「待验证清单」里改状态。
 - 本 skill 目录下的文件保持不变。运行中沉淀的新标尺写进拆解书同目录的 `golden-local.md`。
@@ -74,8 +74,8 @@ metadata:
    - 找到，用户带来新材料、内行的回答或更正，或要在这份里再拆一条流程：读取 `references/update.md`，照它做。
    - 找到，还没做完：读「进度状态」，用一句话说明上次停在哪、下一步是什么，从下一步继续。已拍板的事项不重问；上次停在断点而用户还没回答时，重新抛出那个问题。
    - 没找到：新开。在回复用户之前按 `assets/map-template.md` 建档，这时只填「进度状态」。
-   - `<工作区根>/ontology/agent-specs/` 或旧位置 `<工作区根>/agent-specs/` 里文件名以 `_业务本体与Agent规格书.md` 结尾的是旧格式，业务本体写在它的「阶段一」「阶段二」里。用户要更新的是这样一份时，把它当拆解书照 `references/update.md` 改，不另建新文件。
-2. **查学习笔记**：列出 `<工作区根>/ontology/notes/`（没有工作区时是 `~/ontology/notes/`）；它不存在时改列旧位置 `<工作区根>/ontology-notes/`。都不存在也是一种结果。里面有这个领域的笔记就读完，Step 4–5 拿它当初稿。把结果写入进度状态的「学习笔记」一栏：笔记的路径，或「无」。
+   - `<工作区根>/.z-skills/ontology/agent-specs/` 或旧位置 `<工作区根>/ontology/agent-specs/`、`<工作区根>/agent-specs/` 里文件名以 `_业务本体与Agent规格书.md` 结尾的是旧格式，业务本体写在它的「阶段一」「阶段二」里。用户要更新的是这样一份时，把它当拆解书照 `references/update.md` 改，不另建新文件。
+2. **查学习笔记**：列出 `<工作区根>/.z-skills/ontology/notes/`（没有工作区时是 `~/.z-skills/ontology/notes/`）；它不存在时依次改列旧位置 `<工作区根>/ontology/notes/`、`<工作区根>/ontology-notes/`。都不存在也是一种结果。里面有这个领域的笔记就读完，Step 4–5 拿它当初稿。把结果写入进度状态的「学习笔记」一栏：笔记的路径，或「无」。
 3. **检索模式**：有联网检索工具记为联网模式，否则记为离线模式，写入进度状态。记的是环境有没有这个能力，这一步用不用得上不影响记法。中途获得联网能力时，更新状态并补查待查项。
 4. **读标尺**：读取 `references/golden-examples.md`；拆解书同目录有 `golden-local.md` 时也读。输出的硬度以它们为准。
 

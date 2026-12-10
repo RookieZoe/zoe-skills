@@ -4,7 +4,7 @@ disable-model-invocation: true
 description: "把业务拆解书里的一个高频决策写成能进研发评审的 Agent 规格书：检索与推理选型、三档动作清单、程序能判定的动作守卫、Eval 评测集、故障分级和上线度量，最后做一轮验收并回写；没有拆解书时先按 z-onto-biz 把这条流程拆出来。用户要给某个业务流程（审批、退款、商机推进等）设计 Agent 的权限护栏和评测集，问「XX 行业能做什么 Agent」，或要继续、验收已有规格书时使用；只梳理业务、不做 Agent 的交给 z-onto-biz，只想学一个领域的交给 z-onto-learn。"
 metadata:
   author: "RookieZoe<i@rookiezoe.com>"
-  version: "2.1.1"
+  version: "2.2.0"
   tags: "ontology, vertical-agent, harness, eval"
   support: "https://github.com/RookieZoe/zoe-skills"
 ---
@@ -18,7 +18,7 @@ metadata:
 ## 产物
 
 - 文件：`<主题名>_Agent规格书.md`，首次落盘时按 `assets/spec-template.md` 建档，并用一句话告诉用户存放路径。
-- 位置：用户指定的路径；没指定时用 `<工作区根>/ontology/agent-specs/`；没有工作区时用 `~/ontology/agent-specs/`。这个目录里没有要找的规格书，而旧位置 `<工作区根>/agent-specs/`（或 `~/vertical-agent-specs/`）里有时，在旧位置接着用那一份，不搬文件。
+- 位置：用户指定的路径；没指定时用 `<工作区根>/.z-skills/ontology/agent-specs/`；没有工作区时用 `~/.z-skills/ontology/agent-specs/`。这个目录里没有要找的规格书，而旧位置 `<工作区根>/ontology/agent-specs/`、`<工作区根>/agent-specs/`（或 `~/ontology/agent-specs/`、`~/vertical-agent-specs/`）里有时，在旧位置接着用那一份，不搬文件。
 - 每完成一个 Step 就写入文档，同时更新顶部「进度状态」和底部「待验证清单」。跨会话续跑只靠这份文档，所以写完一个 Step 再开始下一个。
 - 本 skill 目录下的文件保持不变。运行中沉淀的新标尺写进规格书同目录的 `golden-local.md`。
 
@@ -49,7 +49,7 @@ metadata:
    - 用户要验收一份已完成阶段三的规格书：直接进入阶段四。
    - 找到的文件名以 `_业务本体与Agent规格书.md` 结尾：这是旧格式，业务本体和规格写在同一份里。续跑它时，下文说的「拆解书」就是这份文档自己，第 2 步不用做；它的阶段一、二没做完时，按 `../z-onto-biz/references/full-entry.md`（Step 0–3.5）和 `../z-onto-biz/references/ontology.md`（Step 4–6）在原位置做完。不拆成两份，不改它的章节名。
    - 没找到：新开，先做第 2 步。
-2. **找拆解书**：列出 `<工作区根>/ontology/biz-maps/`（没有工作区时是 `~/ontology/biz-maps/`）；里面没有时再列旧位置 `<工作区根>/biz-maps/`。都不存在也是一种结果。按主题找 `_业务拆解书.md`，分三种情况：
+2. **找拆解书**：列出 `<工作区根>/.z-skills/ontology/biz-maps/`（没有工作区时是 `~/.z-skills/ontology/biz-maps/`）；里面没有时再依次列旧位置 `<工作区根>/ontology/biz-maps/`、`<工作区根>/biz-maps/`。都不存在也是一种结果。按主题找 `_业务拆解书.md`，分三种情况：
    - 找到，并且它的「流程清单」里用户要的这条流程状态是「已拆」：读完整份，用它。
    - 找到，但这条流程还是「未拆」「在拆」或不在清单里：读取 `../z-onto-biz/SKILL.md`，照它的开工检查接着把这条流程拆完，做到它的断点 3 用户确认为止，再回到这里。
    - 没找到：读取 `../z-onto-biz/SKILL.md`，照它从开工检查做起，把用户说的这条流程拆出来（用户说得出具体流程的走它的快速入口，说不出的走完整入口），做到它的断点 3 用户确认为止，再回到这里。先用一句话告诉用户：「还没有这块业务的拆解书，先把这条流程拆出来，再写 Agent 规格。」

@@ -3,7 +3,7 @@ name: z-onto-learn
 description: "拆解一个陌生领域或一个不熟的概念（方法论、框架、协议、术语都算）：给领域搭出对象、关系和状态机的骨架，给概念判断它新在哪、和相近概念差在哪、值不值得学。用户说「快速了解、入门 XX 领域」「XX 是什么、新在哪、和 YY 有什么区别、要不要学」，或带着新材料、内行的说法来补充和更正已有的拆解笔记时使用；只要一句话解释的直接回答，要把一块业务拆到流程、规则和拍板人的交给 z-onto-biz，要 Agent 规格书的交给 z-onto-agent。"
 metadata:
   author: "RookieZoe<i@rookiezoe.com>"
-  version: "1.5.1"
+  version: "1.6.0"
   tags: "ontology, learning, domain-modeling, concept-analysis"
   support: "https://github.com/RookieZoe/zoe-skills"
 ---
@@ -18,8 +18,8 @@ metadata:
 
 拆解结果落盘保存，下次接着用：
 
-- 架子目录：用户指定的路径；没指定时用 `<工作区根>/ontology/notes/`；没有工作区时用 `~/ontology/notes/`。`<工作区根>/ontology/` 是这套 skill 共用的目录，业务拆解书和 Agent 规格书在它下面的 `biz-maps/` 和 `agent-specs/`。
-- 这个目录不存在，而旧位置 `<工作区根>/ontology-notes/`（或 `~/ontology-notes/`）存在时，旧位置就是架子目录，接着用它，不搬文件。
+- 架子目录：用户指定的路径；没指定时用 `<工作区根>/.z-skills/ontology/notes/`；没有工作区时用 `~/.z-skills/ontology/notes/`。`<工作区根>/.z-skills/ontology/` 是这套 skill 共用的目录，业务拆解书和 Agent 规格书在它下面的 `biz-maps/` 和 `agent-specs/`。
+- 这个目录不存在，而旧位置 `<工作区根>/ontology/notes/`、`<工作区根>/ontology-notes/`（或 `~/ontology/notes/`、`~/ontology-notes/`）有一个存在时，按这个顺序先找到的那个就是架子目录，接着用它，不搬文件。
 - 领域拆解存为 `<领域名>.md`。文档已存在时不重拆，走流程里的更新分支。
 - 新概念的挂载卡追加到相关领域文档的「新词挂载」一节；架子里没有相关领域时，在 `待归位.md` 里记一行。以后新建领域文档时，属于它的行会挪进那份文档。
 - 写入后用一句话告诉用户路径。
