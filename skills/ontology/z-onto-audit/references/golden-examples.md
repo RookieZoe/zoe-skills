@@ -10,7 +10,7 @@
   - `app/api/loans.py:88`：`loan.status = "RETURNED"`
   - `app/jobs/overdue.py:31`：`loan.status = "OVERDUE"`
   - `app/admin/fix.py:12`：`loan.status = request.form["status"]`
-  - 其余 3 处见实然流转表。没有找到所有写入都经过的函数。
+  - 其余 3 处见现状流转表。没有找到所有写入都经过的函数。
   - 代价证据：出过事，提交 `3f9a1c2`「修复已归还的借阅被重新标成逾期」；压在高代价动作上，`overdue.py:40` 在置为 `OVERDUE` 后生成罚金记录。
 
 ## 标尺 2：结论
