@@ -2,7 +2,7 @@
      width="1200" height="780" viewBox="0 0 1200 780"
      role="img" aria-labelledby="onto-title onto-desc">
   <title id="onto-title">本体论方法套件（skills/ontology）完整工作流与证据规则</title>
-  <desc id="onto-desc">详细展示 z-onto-learn、z-onto-biz、z-onto-agent 三个 skill 的分支入口、证据分级、共用落盘目录 ontology/、跨级独立开工机制以及验收回写闭环，以及给现有项目做体检的 z-onto-audit、它交给 z-onto-biz 和 z-onto-agent 的两个出口，和照改造规格改代码的 z-onto-refit。</desc>
+  <desc id="onto-desc">详细展示 z-onto-learn、z-onto-biz、z-onto-agent 三个 skill 的分支入口、证据分级、共用落盘目录 .z-skills/ontology/、跨级独立开工机制以及验收回写闭环，以及给现有项目做体检的 z-onto-audit、它交给 z-onto-biz 和 z-onto-agent 的两个出口，和照改造规格改代码的 z-onto-refit。</desc>
 
   <defs>
     <marker id="o-arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -37,8 +37,8 @@
     <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 4 档证据：实证 / 口述 / 推断</text>
 
     <rect x="24" y="206" width="284" height="64" rx="10" fill="#F4F2EC"/>
-    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">OUTPUT</text>
-    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#14171A">ontology/notes/&lt;领域&gt;.md</text>
+    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#5C636E">OUTPUT · .z-skills/ontology/</text>
+    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#14171A">notes/&lt;领域&gt;.md</text>
   </g>
 
   <!-- Arrow 01 -> 02 -->
@@ -59,8 +59,8 @@
     <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 9 档证据 + 搜开摘原件取证</text>
 
     <rect x="24" y="206" width="284" height="64" rx="10" fill="#F4F2EC"/>
-    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">OUTPUT (+ _sources/)</text>
-    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#14171A">ontology/biz-maps/*.md</text>
+    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#5C636E">OUTPUT · .z-skills/ontology/</text>
+    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#14171A">biz-maps/*.md + _sources/</text>
   </g>
 
   <!-- Arrow 02 -> 03 -->
@@ -81,8 +81,8 @@
     <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#B4533C">• 非 A 档守卫标「不得上线」</text>
 
     <rect x="24" y="206" width="284" height="64" rx="10" fill="#EEF2FF"/>
-    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#1E40AF">OUTPUT</text>
-    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#1E40AF">ontology/agent-specs/*.md</text>
+    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#1E40AF">OUTPUT · .z-skills/ontology/</text>
+    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#1E40AF">agent-specs/*.md</text>
   </g>
 
   <!-- Bottom channels: Write-back loop & Independent start -->
@@ -114,7 +114,7 @@
 
     <rect x="226" y="122" width="464" height="48" rx="10" fill="#F4F2EC"/>
     <text x="240" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">OUTPUT</text>
-    <text x="318" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#14171A">ontology/audits/*.md</text>
+    <text x="318" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" fill="#14171A">.z-skills/ontology/audits/*.md</text>
   </g>
 
   <!-- Arrow 04 -> 05 -->

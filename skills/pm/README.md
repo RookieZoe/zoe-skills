@@ -2,6 +2,10 @@
 
 产品经理要拿依据和数字做的几类判断，分两组：做 AI 功能时的形态、质量和成本；一般产品决策里的实验和市场规模。每个 skill 都能单独用；和本体论那一组配合时，各自的说明里写了在哪一步转交。
 
+<p align="center">
+  <img src="../../assets/readme/pm-suite.svg" width="100%" alt="产品经理方法：z-ai-shape 定形态、z-ai-eval 管质量、z-ai-cost 算成本连成一条线，z-ab-test 判实验，z-market-size 算市场规模">
+</p>
+
 ## 包含的 skill
 
 | skill | 用来做什么 | 怎么启动 |

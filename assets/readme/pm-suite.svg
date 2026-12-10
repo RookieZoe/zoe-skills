@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="878" viewBox="0 0 1200 878"
+     role="img" aria-labelledby="pm-title pm-desc">
+  <title id="pm-title">产品经理方法套件（skills/pm）五个 skill 的分工与衔接</title>
+  <desc id="pm-desc">上排是 AI 功能的三个 skill：z-ai-shape 定形态，z-ai-eval 管质量，z-ai-cost 算成本和毛利，三个连成一条线，成本方案里会改变输出质量的要回到评测确认。下排是一般产品决策的两个 skill：z-ab-test 设计并判读 A/B 实验，z-market-size 测算市场规模。五个 skill 的产物都落在 .z-skills/product/ 下。</desc>
+
+  <defs>
+    <marker id="p-arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E40AF"/>
+    </marker>
+    <marker id="p-arrow-guard" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B4533C"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0.75" y="0.75" width="1198.5" height="876.5" rx="20" fill="#FAF9F6" stroke="#E2DFD7" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <g transform="translate(52 44)">
+    <text letter-spacing="1" x="0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#1E40AF">SKILLS / PM /</text>
+    <text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="32" font-weight="700" fill="#14171A">给 AI 功能定形态、管质量、算成本，用实验和市场测算做产品决策</text>
+  </g>
+
+  <!-- Group label: AI features -->
+    <text x="52" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">AI 功能 · 三个连成一条线</text>
+
+  <!-- Stage 01: z-ai-shape -->
+  <g transform="translate(52 148)">
+    <rect x="0" y="0" width="332" height="292" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">01 · 定形态</text>
+    <rect x="184" y="18" width="124" height="28" rx="6" fill="#F2F0EA"/>
+    <text x="246.0" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#464D57">/z-ai-shape</text>
+    <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#14171A">z-ai-shape</text>
+    <line x1="24" y1="90" x2="308" y2="90" stroke="#ECEAE3" stroke-width="1.2"/>
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 走 2–3 个例子，答 15 道题</text>
+    <text x="24" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 单次调用 / 工作流 / Agent</text>
+    <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#B4533C">• 对话框不是默认答案</text>
+    <rect x="24" y="206" width="284" height="64" rx="10" fill="#F4F2EC"/>
+    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">OUTPUT</text>
+    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" fill="#14171A">.z-skills/product/ai-shape/</text>
+  </g>
+
+  <line x1="384" y1="294" x2="430" y2="294" stroke="#1E40AF" stroke-width="2" marker-end="url(#p-arrow-blue)"/>
+
+  <!-- Stage 02: z-ai-eval -->
+  <g transform="translate(434 148)">
+    <rect x="0" y="0" width="332" height="292" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">02 · 管质量</text>
+    <rect x="192" y="18" width="116" height="28" rx="6" fill="#F2F0EA"/>
+    <text x="250.0" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#464D57">/z-ai-eval</text>
+    <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#14171A">z-ai-eval</text>
+    <line x1="24" y1="90" x2="308" y2="90" stroke="#ECEAE3" stroke-width="1.2"/>
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 硬约束 + 3–6 条是否细则</text>
+    <text x="24" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 评测集、判法、上线决策规则</text>
+    <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#B4533C">• 没给的基线和阈值写「待定」</text>
+    <rect x="24" y="206" width="284" height="64" rx="10" fill="#F4F2EC"/>
+    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">OUTPUT</text>
+    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" fill="#14171A">.z-skills/product/ai-eval/</text>
+  </g>
+
+  <line x1="766" y1="294" x2="812" y2="294" stroke="#1E40AF" stroke-width="2" marker-end="url(#p-arrow-blue)"/>
+
+  <!-- Stage 03: z-ai-cost -->
+  <g transform="translate(816 148)">
+    <rect x="0" y="0" width="332" height="292" rx="14" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.8"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">03 · 算成本</text>
+    <rect x="192" y="18" width="116" height="28" rx="6" fill="#EEF2FF"/>
+    <text x="250.0" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#1E40AF">/z-ai-cost</text>
+    <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#14171A">z-ai-cost</text>
+    <line x1="24" y1="90" x2="308" y2="90" stroke="#ECEAE3" stroke-width="1.2"/>
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 列出一次任务花钱的每一处</text>
+    <text x="24" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 单次成本、各分位用户毛利</text>
+    <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#B4533C">• 模型单价不凭记忆填</text>
+    <rect x="24" y="206" width="284" height="64" rx="10" fill="#EEF2FF"/>
+    <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#1E40AF">OUTPUT</text>
+    <text x="38" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" fill="#1E40AF">.z-skills/product/ai-cost/</text>
+  </g>
+
+  <!-- Return loop: cost scenarios that change quality go back to eval -->
+  <path d="M 982 440 L 982 494 Q 982 508 968 508 L 614 508 Q 600 508 600 494 L 600 448"
+        fill="none" stroke="#B4533C" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#p-arrow-guard)"/>
+  <rect x="640" y="492" width="302" height="32" rx="6" fill="#FAF9F6"/>
+    <text x="791" y="514" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#B4533C">会改变输出质量的方案先回评测</text>
+
+  <g transform="translate(52 480)">
+    <rect x="0" y="0" width="456" height="44" rx="10" fill="#F2F0EA" stroke="#DFDCD3" stroke-width="1.2"/>
+    <circle cx="22" cy="22" r="5" fill="#1E40AF"/>
+    <text x="38" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#2C323B">数字和结论都由脚本算出，没给的数不编</text>
+  </g>
+
+  <!-- Group label: product decisions -->
+    <text x="52" y="570" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">产品决策 · 各自单独用</text>
+
+  <!-- Stage 04: z-ab-test -->
+  <g transform="translate(52 582)">
+    <rect x="0" y="0" width="525" height="256" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">04 · 实验</text>
+    <rect x="385" y="18" width="116" height="28" rx="6" fill="#F2F0EA"/>
+    <text x="443.0" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#464D57">/z-ab-test</text>
+    <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#14171A">z-ab-test</text>
+    <line x1="24" y1="90" x2="501" y2="90" stroke="#ECEAE3" stroke-width="1.2"/>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 开跑前写定指标、最小可检测提升、样本量和决策规则</text>
+    <text x="24" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 实验后先查数据可不可信，再看提升、置信区间和 p 值</text>
+    <text x="24" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#B4533C">• 不凭一个 p 值下结论，不替你定多大的提升才值得</text>
+    <rect x="24" y="196" width="477" height="40" rx="10" fill="#F4F2EC"/>
+    <text x="38" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">OUTPUT</text>
+    <text x="116" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#14171A">.z-skills/product/ab-test/</text>
+  </g>
+
+  <!-- Stage 05: z-market-size -->
+  <g transform="translate(623 582)">
+    <rect x="0" y="0" width="525" height="256" rx="14" fill="#FFFFFF" stroke="#D9D6CD" stroke-width="1.5"/>
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#1E40AF">05 · 市场</text>
+    <rect x="349" y="18" width="152" height="28" rx="6" fill="#F2F0EA"/>
+    <text x="425.0" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#464D57">/z-market-size</text>
+    <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#14171A">z-market-size</text>
+    <line x1="24" y1="90" x2="501" y2="90" stroke="#ECEAE3" stroke-width="1.2"/>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 三层市场：总体、可服务、可获得；结论用可获得市场</text>
+    <text x="24" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#2C323B">• 自下而上、自上而下各算一遍，差 3 倍以上逐项对比</text>
+    <text x="24" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#B4533C">• 行业数字先用搜索和研报工具查，查不到记「待查」</text>
+    <rect x="24" y="196" width="477" height="40" rx="10" fill="#F4F2EC"/>
+    <text x="38" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#5C636E">OUTPUT</text>
+    <text x="116" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#14171A">.z-skills/product/market-size/</text>
+  </g>
+</svg>
